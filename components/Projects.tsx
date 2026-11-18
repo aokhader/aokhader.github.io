@@ -47,15 +47,29 @@ const Projects = () => {
                       {tag}
                     </span>
                   ))}
-                  {project.code && (
-                    <a
-                      href={project.code}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="ml-auto font-mono text-[11.5px] font-semibold"
-                    >
-                      {project.codeLabel ?? "CODE ↗"}
-                    </a>
+                  {(project.live || project.code) && (
+                    <div className="ml-auto flex items-center gap-3">
+                      {project.live && (
+                        <a
+                          href={project.live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-mono text-[11.5px] font-semibold underline underline-offset-4"
+                        >
+                          {project.liveLabel ?? "LIVE SITE ↗"}
+                        </a>
+                      )}
+                      {project.code && (
+                        <a
+                          href={project.code}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-mono text-[11.5px] font-semibold"
+                        >
+                          {project.codeLabel ?? "CODE ↗"}
+                        </a>
+                      )}
+                    </div>
                   )}
                 </div>
               </div>

@@ -120,10 +120,23 @@ export type Project = {
   code?: string;
   /** Overrides the default "CODE ↗" link label (e.g. a PR rather than a repo). */
   codeLabel?: string;
+  /** Deployed app, shown as a second link beside the code one. */
+  live?: string;
+  /** Overrides the default "LIVE SITE ↗" label. */
+  liveLabel?: string;
 };
 
 export const featuredProjects: Project[] = [
-  // Drop screenshots at public/projects/remem.jpg and ringdown.jpg to take these two off the tiled panel.
+  // GameExplorer is the only card without a screenshot: drop one at public/projects/game-explorer.png and add an image field.
+  {
+    name: "GameExplorer",
+    meta: "MAR — OCT 2026 · WEB + iOS + ANDROID",
+    desc: "A five-game board-game platform on one account — chess, checkers, reversi, Go, and Liquidate, an original property-trading game. A TypeScript monorepo (pnpm + Turborepo) shares the engines, bots and app logic between a Next.js 16 site on Vercel and an Expo React Native app, while an Express and Socket.IO server on Render runs online play with Redis game state, server-validated moves, both clocks and matchmaking. Supabase backs accounts, ratings and saved games; bots scale from beginner up to a real chess engine, and every puzzle is proved legal, unique and forced when it is written. The iOS and Android build is in TestFlight and Play testing.",
+    tags: ["TypeScript", "Next.js", "React Native", "Socket.IO"],
+    live: "https://game-explorer-site.vercel.app/",
+    liveLabel: "PLAY NOW ↗",
+    code: "https://github.com/aokhader/GameExplorer",
+  },
   {
     name: "RingDown",
     meta: "OCT 2026 · ★ 2ND PLACE · C0MPILED-16",
@@ -174,6 +187,14 @@ export const featuredProjects: Project[] = [
     tags: ["Unity", "C#", "Meta XR", "Gemini"],
     code: "https://github.com/UnityVRProjects/YouPresent",
   },
+  {
+    name: "Open Your Eyes",
+    meta: "OCT 2025 — FEB 2026 · ★ PLAYER'S CHOICE · TRITONWARE GAMEJAM",
+    desc: "A 2D rogue-like dungeon crawler built in Unity around a vision-loss mechanic, with a storyline about discovering yourself and regaining your sight. Designed multiple levels and enemy types, and showcased it against 30+ teams at the TritonWare GameJam.",
+    tags: ["Unity", "C#", "Game Design"],
+    image: "/projects/open-your-eyes.jpg",
+    code: "https://github.com/aokhader/OpenYourEyes",
+  },
 ];
 
 export type EarlierProject = {
@@ -197,11 +218,6 @@ export const earlierProjects: EarlierProject[] = [
     name: "BTTAI AJL Kaggle",
     desc: "ViT16 fine-tuned on HAM1000 for equitable skin-cancer detection — 12/75 on the leaderboard",
     code: "https://github.com/aokhader/ucla_ajl_team2",
-  },
-  {
-    name: "Open Your Eyes",
-    desc: "2D rogue-like dungeon crawler built around a vision-loss mechanic — Player's Choice at TritonWare GameJam",
-    code: "https://github.com/aokhader/OpenYourEyes",
   },
   {
     name: "YouTubeOffline",
