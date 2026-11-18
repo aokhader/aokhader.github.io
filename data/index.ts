@@ -127,12 +127,12 @@ export type Project = {
 };
 
 export const featuredProjects: Project[] = [
-  // GameExplorer is the only card without a screenshot: drop one at public/projects/game-explorer.png and add an image field.
   {
     name: "GameExplorer",
     meta: "MAR — OCT 2026 · WEB + iOS + ANDROID",
     desc: "A five-game board-game platform on one account — chess, checkers, reversi, Go, and Liquidate, an original property-trading game. A TypeScript monorepo (pnpm + Turborepo) shares the engines, bots and app logic between a Next.js 16 site on Vercel and an Expo React Native app, while an Express and Socket.IO server on Render runs online play with Redis game state, server-validated moves, both clocks and matchmaking. Supabase backs accounts, ratings and saved games; bots scale from beginner up to a real chess engine, and every puzzle is proved legal, unique and forced when it is written. The iOS and Android build is in TestFlight and Play testing.",
     tags: ["TypeScript", "Next.js", "React Native", "Socket.IO"],
+    image: "/projects/game-explorer.png",
     live: "https://game-explorer-site.vercel.app/",
     liveLabel: "PLAY NOW ↗",
     code: "https://github.com/aokhader/GameExplorer",
