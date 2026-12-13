@@ -33,6 +33,8 @@ export const navLinks = [
 export type Experience = {
   meta: string;
   company: string;
+  /** Square mark under public/logos. */
+  logo: string;
   title: string;
   desc: string;
   metrics: string[];
@@ -42,6 +44,7 @@ export const experiences: Experience[] = [
   {
     meta: "AUG 2026 — PRESENT · SANTA CLARA, CA",
     company: "BMC Helix",
+    logo: "/logos/bmc.svg",
     title: "Software Engineer",
     desc: "Turned a spreadsheet-and-email mentorship process into Skill Up, a governed app on BMC Helix Innovation Studio. Owned program-cycle completion, mentor and mentee dashboards, admin configuration, and notifications across Java/Spring, Python, and Node/TypeScript services. Rebuilt the survey builder, added a mid-cycle opt-out flow, and cleared the pre-launch security review with role-based access gates.",
     metrics: ["shipped to 500+ employees", "Java/Spring + Python + TypeScript", "unit + E2E tested"],
@@ -49,6 +52,7 @@ export const experiences: Experience[] = [
   {
     meta: "JUN — AUG 2025 · SANTA CLARA, CA",
     company: "BMC Software",
+    logo: "/logos/bmc.svg",
     title: "Software Engineering Intern",
     desc: "Built a new AIOps tool on the GenAI team folding customers' ServiceNow data into BMC's product line — LangChain/LangGraph CRUD tooling over ServiceNow's REST API, an ASGI server pushing real-time updates, and a semantic model that dynamically parses data configurations. Refactored 1000+ lines into a reusable tool factory that extends to products like Salesforce.",
     metrics: ["+17% projected revenue", "+100K expected users", "60% faster updates"],
@@ -56,6 +60,7 @@ export const experiences: Experience[] = [
   {
     meta: "AUG — DEC 2024 · REMOTE",
     company: "Ocelot",
+    logo: "/logos/ocelot.png",
     title: "AI Studio Fellow",
     desc: "Built a sentiment-conditioned LLM for student mental-health conversations, validated through a 50-sample human evaluation. Optimized a 7B-parameter deployment to run in real time on local hardware, and compressed the training cycle through CUDA optimization across 5,600+ multi-domain samples.",
     metrics: [
@@ -68,6 +73,8 @@ export const experiences: Experience[] = [
   {
     meta: "JUN — AUG 2026 & SEP 2023 — JUN 2024",
     company: "UC San Diego",
+    // Generic icon: UCSD's logo and seal need written authorization (PPM 510-10).
+    logo: "/logos/school.svg",
     title: "Instructional Assistant",
     desc: "Built a 1:10-scale self-driving car up from the base chassis with a Raspberry Pi, VESC motor controller, and OAK-D camera, ready to follow lanes once calibrated. Helped 60+ students in CSE 190 and ECE 148 build and debug their own. Earlier, mentored 800+ students in C pointers, dynamic memory allocation, and bitwise operations.",
     metrics: ["1:10-scale lane-following car", "860+ students taught", "100% positive feedback"],

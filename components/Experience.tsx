@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { BlurFade } from "./ui/blur-fade";
 import { Section } from "./ui/section";
 import { alsoRoles, experiences } from "@/data";
@@ -12,10 +13,19 @@ const Experience = () => {
               <div className="font-mono text-[11.5px] font-semibold text-olive">
                 {role.meta}
               </div>
-              <h3 className="font-display text-2xl font-bold">
-                {role.company}{" "}
-                <span className="font-medium text-faint">— {role.title}</span>
-              </h3>
+              <div className="flex items-center gap-3">
+                <Image
+                  src={role.logo}
+                  alt=""
+                  width={40}
+                  height={40}
+                  className="size-10 shrink-0 rounded-lg border-2 border-ink bg-cream object-contain p-1"
+                />
+                <h3 className="font-display text-2xl font-bold">
+                  {role.company}{" "}
+                  <span className="font-medium text-faint">— {role.title}</span>
+                </h3>
+              </div>
               <p className="text-[14.5px] leading-[1.6]">{role.desc}</p>
               <div className="mt-auto flex flex-wrap gap-2 pt-1">
                 {role.metrics.map((metric) => (
