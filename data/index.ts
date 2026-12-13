@@ -66,11 +66,11 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    meta: "OCT 2023 — MAY 2024 · UC SAN DIEGO",
-    company: "Triton Robocup",
-    title: "Mechatronics Engineer",
-    desc: "Embedded systems development in C on a 32-bit ARM Cortex-M STM32. Programmed and debugged electronic speed controllers for brushless DC motor control, UART with interrupts for Raspberry Pi data, I2C for IMU reads, and CAN bus for motor commands and encoder feedback. Sensor-fused accelerometer and gyroscope data with a Kalman filter to kill drift.",
-    metrics: ["STM32 / ARM Cortex-M", "Kalman filter sensor fusion"],
+    meta: "JUN — AUG 2026 & SEP 2023 — JUN 2024",
+    company: "UC San Diego",
+    title: "Instructional Assistant",
+    desc: "Built a 1:10-scale self-driving car up from the base chassis with a Raspberry Pi, VESC motor controller, and OAK-D camera, ready to follow lanes once calibrated. Helped 60+ students in CSE 190 and ECE 148 build and debug their own. Earlier, mentored 800+ students in C pointers, dynamic memory allocation, and bitwise operations.",
+    metrics: ["1:10-scale lane-following car", "860+ students taught", "100% positive feedback"],
   },
 ];
 
@@ -84,13 +84,6 @@ export type AlsoRole = {
 };
 
 export const alsoRoles: AlsoRole[] = [
-  {
-    company: "UC San Diego",
-    title: "Instructional Assistant",
-    dates: "Sep 2023 — Jun 2024, Jun — Aug 2026",
-    desc: "Mentored 800+ students through computer systems and software tools — C pointers, dynamic memory allocation, and bitwise operations — tutoring one-on-one, assembling assignments, and proctoring and grading exams. Came back in 2026 to tutor 60+ students in CSE 190 and ECE 148, building self-driving cars from scratch, setting up their Raspberry Pis, and debugging VESC controllers and OAK-D cameras.",
-    metrics: ["860+ students taught", "1000+ exams graded", "100% positive feedback"],
-  },
   {
     company: "Qualcomm Institute",
     title: "Software Engineer Intern",
@@ -126,6 +119,13 @@ export const alsoRoles: AlsoRole[] = [
     dates: "May — Aug 2024",
     desc: "Researched how far neurofeedback can enhance physical rehabilitation for patients with weak or no motor function. Extracted 100+ papers from Web of Science and analyzed them in R, producing bibliometric and sentiment graphs, then presented a poster of the findings at the Think Neuro Summer Symposium.",
     metrics: ["100+ papers analyzed in R", "presented to 1000+ people"],
+  },
+  {
+    company: "Triton Robocup",
+    title: "Mechatronics Engineer",
+    dates: "Oct 2023 — May 2024",
+    desc: "Embedded systems development in C on a 32-bit ARM Cortex-M STM32. Programmed and debugged electronic speed controllers for brushless DC motor control, UART with interrupts for Raspberry Pi data, I2C for IMU reads, and CAN bus for motor commands and encoder feedback. Sensor-fused accelerometer and gyroscope data with a Kalman filter to kill drift.",
+    metrics: ["STM32 / ARM Cortex-M", "Kalman filter sensor fusion"],
   },
   {
     company: "Tatweer Educational Technologies",
