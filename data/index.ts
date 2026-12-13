@@ -53,7 +53,7 @@ export const experiences: Experience[] = [
     meta: "JUN — AUG 2025 · SANTA CLARA, CA",
     company: "BMC Software",
     logo: "/logos/bmc.svg",
-    title: "Software Engineering Intern",
+    title: "SWE Intern",
     desc: "Built a new AIOps tool on the GenAI team folding customers' ServiceNow data into BMC's product line — LangChain/LangGraph CRUD tooling over ServiceNow's REST API, an ASGI server pushing real-time updates, and a semantic model that dynamically parses data configurations. Refactored 1000+ lines into a reusable tool factory that extends to products like Salesforce.",
     metrics: ["+17% projected revenue", "+100K expected users", "60% faster updates"],
   },
@@ -65,7 +65,6 @@ export const experiences: Experience[] = [
     desc: "Built a sentiment-conditioned LLM for student mental-health conversations, validated through a 50-sample human evaluation. Optimized a 7B-parameter deployment to run in real time on local hardware, and compressed the training cycle through CUDA optimization across 5,600+ multi-domain samples.",
     metrics: [
       "84% tone accuracy (+30% vs GPT-2)",
-      "4.1/5.0 human eval",
       "14 GB → 3.5 GB (4-bit)",
       "training 8 h → 30 min",
     ],
