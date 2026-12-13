@@ -1,5 +1,5 @@
 // Single source of truth for all site content — "Player Two, hybrid" (3a).
-// Experiences & projects synced from linkedin.com/in/abdulaziz-khader (Jul 2026).
+// Experiences & projects synced from linkedin.com/in/abdulaziz-khader (Dec 2026).
 
 export const site = {
   name: "Abdulaziz Khader",
@@ -40,11 +40,11 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    meta: "APR — OCT 2025 · UC SAN DIEGO",
-    company: "System Energy Efficiency Lab",
-    title: "Researcher",
-    desc: "Optimizing LLMs to run on a new type of DRAM at UCSD's SEELab, working across model sizes from 1B to 7B parameters.",
-    metrics: ["1B — 7B parameter models", "DRAM / LLM optimization"],
+    meta: "AUG 2026 — PRESENT · SANTA CLARA, CA",
+    company: "BMC Helix",
+    title: "Software Engineer",
+    desc: "Turned a spreadsheet-and-email mentorship process into Skill Up, a governed app on BMC Helix Innovation Studio. Owned program-cycle completion, mentor and mentee dashboards, admin configuration, and notifications across Java/Spring, Python, and Node/TypeScript services. Rebuilt the survey builder, added a mid-cycle opt-out flow, and cleared the pre-launch security review with role-based access gates.",
+    metrics: ["shipped to 500+ employees", "Java/Spring + Python + TypeScript", "unit + E2E tested"],
   },
   {
     meta: "JUN — AUG 2025 · SANTA CLARA, CA",
@@ -52,13 +52,6 @@ export const experiences: Experience[] = [
     title: "Software Engineering Intern",
     desc: "Built a new AIOps tool on the GenAI team folding customers' ServiceNow data into BMC's product line — LangChain/LangGraph CRUD tooling over ServiceNow's REST API, an ASGI server pushing real-time updates, and a semantic model that dynamically parses data configurations. Refactored 1000+ lines into a reusable tool factory that extends to products like Salesforce.",
     metrics: ["+17% projected revenue", "+100K expected users", "60% faster updates"],
-  },
-  {
-    meta: "SEP — DEC 2024 · REMOTE",
-    company: "Product Manager Accelerator",
-    title: "Software Engineer Intern",
-    desc: "Built a full-stack web app integrating reinforcement learning with a scalable database to evaluate players' chess games and surface move patterns and historical trends, wiring frontend workflows to Flask REST APIs, LangChain, and Google Gemini.",
-    metrics: ["−40% retrieval latency", "Supabase position store"],
   },
   {
     meta: "AUG — DEC 2024 · REMOTE",
@@ -73,27 +66,6 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    meta: "MAY — AUG 2024 · AI & ML FELLOWSHIP",
-    company: "Break Through Tech",
-    title: "AI & ML Fellow",
-    desc: "Implemented machine learning and neural network models across ensemble regression, computer vision for digit classification, and NLP. Built a Deep Averaging Network for sentiment analysis on 2,000+ book reviews with a TF-IDF vectorizer, then benchmarked it against logistic regression and LSTM models using AUC ROC.",
-    metrics: ["85% testing accuracy", "2,000+ book reviews"],
-  },
-  {
-    meta: "MAY — AUG 2024 · SUMMER RESEARCH",
-    company: "Think Neuro, Inc.",
-    title: "Summer Research Intern",
-    desc: "Researched how far neurofeedback can enhance physical rehabilitation for patients with weak or no motor function. Extracted 100+ papers from Web of Science and analyzed them in R, producing bibliometric and sentiment graphs, then presented a poster of the findings at the Think Neuro Summer Symposium.",
-    metrics: ["100+ papers analyzed in R", "presented to 1000+ people"],
-  },
-  {
-    meta: "SEP 2023 — JUN 2024 · UC SAN DIEGO",
-    company: "UC San Diego",
-    title: "Instructional Assistant",
-    desc: "Mentored 800+ students through computer systems and software tools — C pointers, dynamic memory allocation, and bitwise operations — tutoring one-on-one, assembling assignments, and proctoring and grading exams.",
-    metrics: ["800+ students mentored", "1000+ exams graded", "100% positive feedback"],
-  },
-  {
     meta: "OCT 2023 — MAY 2024 · UC SAN DIEGO",
     company: "Triton Robocup",
     title: "Mechatronics Engineer",
@@ -102,12 +74,66 @@ export const experiences: Experience[] = [
   },
 ];
 
-/** Roles listed on LinkedIn without a write-up — shown as a compact row. */
-export type AlsoRole = { company: string; title: string; dates: string };
+/** Everything beyond the headline cards — compact rows that expand when there is a write-up. */
+export type AlsoRole = {
+  company: string;
+  title: string;
+  dates: string;
+  desc?: string;
+  metrics?: string[];
+};
 
 export const alsoRoles: AlsoRole[] = [
+  {
+    company: "UC San Diego",
+    title: "Instructional Assistant",
+    dates: "Sep 2023 — Jun 2024, Jun — Aug 2026",
+    desc: "Mentored 800+ students through computer systems and software tools — C pointers, dynamic memory allocation, and bitwise operations — tutoring one-on-one, assembling assignments, and proctoring and grading exams. Came back in 2026 to tutor 60+ students in CSE 190 and ECE 148, building self-driving cars from scratch, setting up their Raspberry Pis, and debugging VESC controllers and OAK-D cameras.",
+    metrics: ["860+ students taught", "1000+ exams graded", "100% positive feedback"],
+  },
+  {
+    company: "Qualcomm Institute",
+    title: "Software Engineer Intern",
+    dates: "Sep 2025 — Jun 2026",
+    desc: "Exploratory VR work on mapping out a 2 × 2 km space.",
+  },
   { company: "Triton XR", title: "Events Board Director", dates: "Jan — Jun 2026" },
+  { company: "Basta G-SWEP", title: "Google Software Engineer Program", dates: "Oct — Dec 2025" },
+  {
+    company: "System Energy Efficiency Lab",
+    title: "Researcher",
+    dates: "Apr — Jun 2025",
+    desc: "Benchmarked LLMs from 1B to 7B parameters on a new type of DRAM at UCSD's SEELab.",
+  },
+  {
+    company: "Product Manager Accelerator",
+    title: "Software Engineer Intern",
+    dates: "Sep — Dec 2024",
+    desc: "Built a full-stack web app integrating reinforcement learning with a scalable database to evaluate players' chess games and surface move patterns and historical trends, wiring frontend workflows to Flask REST APIs, LangChain, and Google Gemini.",
+    metrics: ["−40% retrieval latency", "Supabase position store"],
+  },
   { company: "Headstarter AI", title: "Software Engineering Fellow", dates: "Jul — Aug 2024" },
+  {
+    company: "Break Through Tech",
+    title: "AI & ML Fellow",
+    dates: "May — Aug 2024",
+    desc: "Implemented machine learning and neural network models across ensemble regression, computer vision for digit classification, and NLP. Built a Deep Averaging Network for sentiment analysis on 2,000+ book reviews with a TF-IDF vectorizer, then benchmarked it against logistic regression and LSTM models using AUC ROC.",
+    metrics: ["85% testing accuracy", "2,000+ book reviews"],
+  },
+  {
+    company: "Think Neuro, Inc.",
+    title: "Summer Research Intern",
+    dates: "May — Aug 2024",
+    desc: "Researched how far neurofeedback can enhance physical rehabilitation for patients with weak or no motor function. Extracted 100+ papers from Web of Science and analyzed them in R, producing bibliometric and sentiment graphs, then presented a poster of the findings at the Think Neuro Summer Symposium.",
+    metrics: ["100+ papers analyzed in R", "presented to 1000+ people"],
+  },
+  {
+    company: "Tatweer Educational Technologies",
+    title: "Intern",
+    dates: "Aug — Sep 2023",
+    desc: "Worked in the Networking Operations Center of Saudi Arabia's largest education technology company, using SolarWinds on a 100M+ SAR national project to monitor network devices across 20,000 public schools. Also gathered technical requirements for the presales team's design documents, cost sheets, and proposals.",
+    metrics: ["20,000 schools", "supported 20M+ SAR in new deals"],
+  },
 ];
 
 export type Project = {
@@ -129,7 +155,7 @@ export type Project = {
 export const featuredProjects: Project[] = [
   {
     name: "GameExplorer",
-    meta: "MAR — OCT 2026 · WEB + iOS + ANDROID",
+    meta: "MAR 2025 — PRESENT · WEB + iOS + ANDROID",
     desc: "A five-game board-game platform on one account — chess, checkers, reversi, Go, and Liquidate, an original property-trading game. A TypeScript monorepo (pnpm + Turborepo) shares the engines, bots and app logic between a Next.js 16 site on Vercel and an Expo React Native app, while an Express and Socket.IO server on Render runs online play with Redis game state, server-validated moves, both clocks and matchmaking. Supabase backs accounts, ratings and saved games; bots scale from beginner up to a real chess engine, and every puzzle is proved legal, unique and forced when it is written. The iOS and Android build is in TestFlight and Play testing.",
     tags: ["TypeScript", "Next.js", "React Native", "Socket.IO"],
     image: "/projects/game-explorer.png",
@@ -166,7 +192,7 @@ export const featuredProjects: Project[] = [
   {
     name: "RoboRanger",
     meta: "APR — MAY 2026 · ★ BEST EDGE AI + BEST ELEVENLABS · DATAHACKS 2026",
-    desc: "An edge AI wildlife identification robot on an Arduino Uno Q: a MobileNetV3-Large TFLite classifier (75%+ accuracy across 51 species, calibrated with temperature scaling and TTA) paired with a quantized SmolLM2-360M via llama.cpp for fully offline inference. RAG over sqlite-vec with cosine-similarity thresholding gates hallucinations, and a networked mode streams to an ElevenLabs agent for conversational narration. Won against 100+ teams.",
+    desc: "An edge AI wildlife identification robot on an Arduino Uno Q: a MobileNetV3-Large TFLite classifier (79.5% accuracy across 50 species, calibrated with temperature scaling and TTA) paired with a quantized SmolLM2-360M via llama.cpp for fully offline inference. RAG over sqlite-vec with cosine-similarity thresholding gates hallucinations, and a networked mode streams to an ElevenLabs agent for conversational narration. Won against 100+ teams.",
     tags: ["Python", "C++", "TFLite", "llama.cpp"],
     image: "/projects/roboranger.jpg",
     code: "https://github.com/aokhader/RoboRanger",
@@ -285,7 +311,7 @@ export const achievements = [
   "★ Best Edge AI & ElevenLabs — DataHacks 2026",
   "★ Player's Choice — TritonWare GameJam",
   "★ Demoed at AWE XR 2025",
-  "★ 800+ students taught",
+  "★ 860+ students taught",
 ];
 
 export const contact = {

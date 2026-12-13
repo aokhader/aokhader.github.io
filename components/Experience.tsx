@@ -32,16 +32,46 @@ const Experience = () => {
       <BlurFade inView>
         <div className="nb-card mt-6 px-6 py-2" style={{ boxShadow: "4px 4px 0 var(--color-ink)" }}>
           <div className="py-3 font-mono text-[11.5px] font-semibold text-faint">ALSO</div>
-          {alsoRoles.map((role) => (
-            <div
-              key={role.company}
-              className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 border-t border-dashed border-rule py-2.5"
-            >
-              <span className="min-w-[210px] text-[14.5px] font-semibold">{role.company}</span>
-              <span className="flex-1 text-[13.5px] text-muted">{role.title}</span>
-              <span className="font-mono text-xs text-faint">{role.dates}</span>
-            </div>
-          ))}
+          {alsoRoles.map((role) => {
+            const rowClass = "flex flex-wrap items-baseline gap-x-3.5 gap-y-1 py-2.5";
+            const row = (
+              <>
+                <span className="min-w-[250px] text-[14.5px] font-semibold">{role.company}</span>
+                <span className="flex-1 text-[13.5px] text-muted">{role.title}</span>
+                <span className="font-mono text-xs text-faint">{role.dates}</span>
+                <span
+                  aria-hidden
+                  className="w-3 text-center font-mono text-sm font-semibold text-olive group-open:rotate-45"
+                >
+                  {role.desc && "+"}
+                </span>
+              </>
+            );
+
+            return role.desc ? (
+              <details key={role.company} className="group border-t border-dashed border-rule">
+                <summary
+                  className={`${rowClass} cursor-pointer list-none [&::-webkit-details-marker]:hidden`}
+                >
+                  {row}
+                </summary>
+                <p className="max-w-[820px] pb-3 text-[14.5px] leading-[1.6]">{role.desc}</p>
+                {role.metrics && (
+                  <div className="flex flex-wrap gap-2 pb-4">
+                    {role.metrics.map((metric) => (
+                      <span key={metric} className="nb-metric">
+                        {metric}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </details>
+            ) : (
+              <div key={role.company} className={`${rowClass} border-t border-dashed border-rule`}>
+                {row}
+              </div>
+            );
+          })}
         </div>
       </BlurFade>
     </Section>
